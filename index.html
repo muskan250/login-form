@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cerope — Sign up</title>
+  <meta name="description" content="Cerope — Revolutionizing fashion with AI‑powered styling solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top bar / Navbar -->
+  <header class="topbar" role="banner">
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="Cerope home">
+        <img src="assets/logo.png" width="28" height="28" alt="" aria-hidden="true" />
+        <span class="brand-name">Cerope</span>
+      </a>
+      <nav class="nav-actions" aria-label="primary">
+        <button class="btn btn-ghost" id="exploreBtn" aria-haspopup="true" aria-expanded="false">
+          <span>Explore More</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </button>
+        <div class="user-avatar" aria-hidden="true" title="Profile">
+          <span>👩🏻‍💻</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="main">
+    <div class="container grid-2">
+      <section class="card signup-card" aria-labelledby="signupTitle">
+        <h1 id="signupTitle">Set up Your Cerope Account</h1>
+
+        <form id="signupForm" novalidate>
+          <div class="field">
+            <label for="name"></label>
+            <input type="text" id="name" name="name" placeholder="Name" autocomplete="name" required />
+            <p class="error" id="nameError"></p>
+          </div>
+
+          <div class="field">
+            <label for="email"></label>
+            <input type="email" id="email" name="email" placeholder="Email Address" autocomplete="email" required />
+            <p class="error" id="emailError"></p>
+          </div>
+
+          <div class="field">
+            <label for="password"></label>
+            <div class="with-toggle">
+              <input type="password" id="password" name="password" placeholder="Password" minlength="8" required />
+              <button type="button" class="toggle" data-target="password" aria-label="Show password">👁</button>
+            </div>
+            <p class="error" id="passwordError"></p>
+          </div>
+
+          <div class="field">
+            <label for="confirm"></label>
+            <div class="with-toggle">
+              <input type="password" id="confirm" name="confirm" placeholder="Confirm Password" minlength="8" required />
+              <button type="button" class="toggle" data-target="confirm" aria-label="Show password">👁</button>
+            </div>
+            <p class="error" id="confirmError"></p>
+          </div>
+
+          <div class="field terms">
+            <label class="checkbox">
+              <input type="checkbox" id="agree" required />
+              <span>I agree to Cerope's <a href="#" class="link">Terms of Service</a> &amp; <a href="#" class="link">Privacy Policy</a>.</span>
+            </label>
+            <p class="error" id="agreeError"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary full">Sign Up</button>
+
+          <p class="meta">Already a member? <a href="#" class="link">Sign in</a></p>
+        </form>
+      </section>
+
+      <aside class="card hero-card" aria-label="showcase">
+        <img class="hero" src="assets/cerope-brand.png" alt="Futuristic holographic dress illustration" />
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="brand-block">
+        <a href="#" class="brand">
+          <img src="assets/logo.png" width="28" height="28" alt="" aria-hidden="true" />
+          <span class="brand-name">Cerope</span>
+        </a>
+        <p>Revolutionizing fashion with AI‑powered styling solutions.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">FAQ's</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="#">User Styling</a> <small class="muted">— Launching Soon</small></li>
+          <li><a href="#">Price Comparison</a></li>
+          <li><a href="#">Creator Space</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Policies</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Copyright Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright container">
+      <p>©2025 Cerope. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Explore dropdown -->
+  <div class="popover" id="exploreMenu" role="dialog" aria-modal="false" aria-labelledby="exploreLabel" hidden>
+    <div class="popover-content">
+      <p id="exploreLabel" class="popover-title">Explore Cerope</p>
+      <ul class="popover-list">
+        <li><a href="#">Lookbook</a></li>
+        <li><a href="#">Community</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
